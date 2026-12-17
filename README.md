@@ -1,1 +1,1 @@
-# Git_lab
+# Git_labikkinchi nusxadan
